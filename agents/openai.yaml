@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文连载 · 网文大纲质检与拆卷"
+  short_description: "面向番茄、起点等中文连载，深检设定与大纲，确认方案后逐卷编排细纲并批量生成独立写作包"
+  default_prompt: "用 $webnovel-blueprint 先质检我的设定和总纲并给出修改与分卷方案，待我确认后再按卷产出细纲和逐章写作包，控制重复输入。"

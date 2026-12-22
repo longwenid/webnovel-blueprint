@@ -1,0 +1,6 @@
+.github/modernize/
+__pycache__/
+*.py[cod]
+.DS_Store
+.*.tmp
+.blueprint-cache.json
